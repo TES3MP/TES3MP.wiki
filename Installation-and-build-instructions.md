@@ -14,7 +14,9 @@ Note that no Server binary is currently available for Windows. That means that, 
 Change log for client binaries:
 
 build 003b: [Changelog](http://steamcommunity.com/groups/mwmulti#announcements/detail/817785431545592294)
+
 build 002: Fixes transition between exterior cells for non-local players.
+
 build 001: Original release.
 
 
