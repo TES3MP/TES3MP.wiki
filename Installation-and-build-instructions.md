@@ -1,5 +1,9 @@
 # Microsoft Windows 64-bit
 
+**TES3MP 0.0.1 Server binary build 001 for 64-bit Windows:**
+
+https://drive.google.com/open?id=0B3seKO55c2U_RVBNYzk1dEVSMjQ
+
 **TES3MP 0.0.1 Client binary build 003b for 64-bit Windows:**
 
 https://drive.google.com/open?id=0B3seKO55c2U_MUc4c0R0cTl6RW8
