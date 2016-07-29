@@ -12,8 +12,6 @@ https://drive.google.com/open?id=0B3seKO55c2U_NlpVYkcxN191S0E
 
 https://drive.google.com/open?id=0B3seKO55c2U_LVF4cEhycHdneFk
 
-Note that no Server binary is currently available for Windows. That means that, for the time being, you need to join a server hosted by someone on Linux.
-
 
 Change log for client binaries:
 
