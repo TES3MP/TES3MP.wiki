@@ -5,16 +5,6 @@
 https://drive.google.com/open?id=0B3seKO55c2U_cjAwbzl0cU53T2M
 
 
-Change log for client binaries:
-
-build 003b: [Changelog](http://steamcommunity.com/groups/mwmulti#announcements/detail/817785431545592294)
-
-build 002: Fixes transition between exterior cells for non-local players.
-
-build 001: Original release.
-
-
-
 # GNU/Linux (and maybe Mac OS X)
 **Distro agnostic install and upgrade script**
 
