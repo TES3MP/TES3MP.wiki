@@ -1,6 +1,6 @@
 # Microsoft Windows 64-bit
 
-**Release 003 from 2016-08-24:**
+**2016-08-24 - release 003:**
 
 https://drive.google.com/open?id=0B3seKO55c2U_cjAwbzl0cU53T2M
 
