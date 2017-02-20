@@ -23,43 +23,29 @@ Tested on Arch Linux, Debian, Ubuntu and Linux Mint currently. Can work on any U
 
 
 
-# Quick instructions for using the Client:
+# Quick instructions for using tes3mp on 64-bit Windows:
 
-1) If you haven't already, install OpenMW and link it to your Morrowind installation.
+**1)** Download tes3mp from above and unpack it somewhere.
 
-2) Download the TES3MP client from above and unpack it somewhere. The Windows version currently has no launcher of its own, but will use the same configuration that you set up in OpenMW.
+**2)** Run _openmw-wizard.exe_ from the tes3mp folder and point it to your Morrowind installation.
 
-3) In your TES3MP folder, edit the following configuration file:
+(This step is not necessary if you already have OpenMW installed and working, because tes3mp will simply use the same settings as it.)
 
-tes3mp-client-default.cfg
+**3)** Run _openmw-launcher.exe_ and select your expansions and plugins from the Data Files section.
 
-Change the following line in it:
+Although there are no restrictions in place as of now, you should probably disable everything other than Tribunal and BloodMoon when joining public servers so as to minimize incompatibilities.
 
-server = mp.tes3mp.com
+**4)** Either click the Play button from _openmw-launcher.exe_ or run _tes3mp-browser.exe_ to start the server browser.
 
-And replace "mp.tes3mp.com" with the IP of the server that you want to join.
+If there are no servers in the list, start your own using _tes3mp-server.exe_ and then connect to it after refreshing the browser.
 
-4) Start up the openmw or openmw.exe in your TES3MP folder. You will spawn next to a Scamp and will have to input your name.
+**5)** If nothing goes wrong, you will spawn in Pelagiad and will have to input your name.
 
-If you have not put in a valid server address in step 3, you will crash.
+If your name has never been used on that server, you will be asked to register it by putting in a password. If it has been used before, you will need to know its password.
 
-Otherwise, if the server is using a registration script, you may be asked to register on it similar to how you register on Minecraft servers. If that is the case, open up the chat using Right Alt and type in the following:
+If it takes you more than 60 seconds to put in your password, you will be disconnected from the server.
 
-> /reg password
-
-Where "password" is the password you wish to use.
-
-The next time you join that server using the same name, write this in chat to log in:
-
-> /login password
-
-If you do not register or log in quickly enough, your game will crash.
+With the passwords currently being stored in plain text, try to avoid using one that you use elsewhere.
 
 Note that F2 can be used to hide the chat area. Simply press it again to reveal it.
 
-
-**Where do I find a server to join?**
-
-Currently, you can only host a server if you have compiled TES3MP on Linux. I will try to create a Windows binary of the server executable soon, but it's trickier than the client.
-
-If you're willing to spend a lot of time in the group's chat during European hours, you may be able to get Grim Kriegor or Norc to host a server for you.
