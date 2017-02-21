@@ -1,9 +1,9 @@
 # Microsoft Windows 64-bit
 
-**2016-10-31 - release 005:**
+**2017-02-21 - release 006:**
 
 
-https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.3.0/tes3mp.Win64.release.0.3.0.005.zip
+https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.5.0/tes3mp.Win64.release.0.5.0.006.zip
 
 
 # GNU/Linux (and maybe Mac OS X)
