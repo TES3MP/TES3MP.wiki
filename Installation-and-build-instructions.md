@@ -3,7 +3,7 @@
 **2017-02-21 - release 006:**
 
 
-https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.5.0/tes3mp.Win64.release.0.5.0.006.zip
+https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.5.0/tes3mp.Win64.release.0.5.0.006b.zip
 
 
 # GNU/Linux (and maybe Mac OS X)
