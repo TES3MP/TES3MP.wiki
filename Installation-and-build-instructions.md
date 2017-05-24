@@ -19,9 +19,9 @@ It will install the needed system dependencies, take care of RakNet and Terra an
 Finally the script will autoconfigure the config files, edit _keepers/tes3mp-client-default.cfg_ and set _server = <IP OF YOUR FAVOURITE SERVER>_.
 Running upgrade.sh will get the latest code changes and allow you to rebuild TES3MP
 
-Tested on Arch Linux, Debian, Ubuntu and Linux Mint currently. Can work on any Unix system if you install the system dependencies for OpenMW and RakNet yourself.
+Tested on Arch Linux, Debian, Ubuntu and Linux Mint* currently. Can work on any Unix system if you install the system dependencies for OpenMW and RakNet yourself.
 
-
+*Linux Mint has some problems with permissions, even as SU. 
 
 # Quick instructions for using tes3mp on 64-bit Windows:
 
