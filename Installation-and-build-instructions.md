@@ -9,19 +9,68 @@ https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.5.1/tes3mp.Wi
 # GNU/Linux (and maybe Mac OS X)
 **Distro agnostic install and upgrade script**
 
-https://github.com/GrimKriegor/Misc/tree/master/TES3MP-deploy
+https://github.com/GrimKriegor/TES3MP-deploy
 
-https://raw.githubusercontent.com/GrimKriegor/Misc/master/TES3MP-deploy/install.sh
-https://raw.githubusercontent.com/GrimKriegor/Misc/master/TES3MP-deploy/upgrade.sh
+Since TES3MP is such a leviathan, the community has been using this script to easily build it and its dependencies across multiple different GNU/Linux distros, following are some suggestions on how to use it
 
-Download both install.sh and upgrade.sh into an empty folder. Run install.sh via the terminal.
-It will install the needed system dependencies, take care of RakNet and Terra and build TES3MP.
-Finally the script will autoconfigure the config files, edit _keepers/tes3mp-client-default.cfg_ and set _server = <IP OF YOUR FAVOURITE SERVER>_.
-Running upgrade.sh will get the latest code changes and allow you to rebuild TES3MP
+**Download** either via git or manually
 
-Tested on Arch Linux, Debian, Ubuntu and Linux Mint* currently. Can work on any Unix system if you install the system dependencies for OpenMW and RakNet yourself.
+    git clone https://github.com/GrimKriegor/TES3MP-deploy
 
-*Linux Mint has some problems with permissions, even as SU. 
+    cd TES3MP-deploy
+
+OR
+
+    mkdir TES3MP-deploy
+
+    cd TES3MP-deploy
+
+    wget https://raw.githubusercontent.com/GrimKriegor/TES3MP-deploy/master/tes3mp-deploy.sh
+
+
+**Check** the available parameters and options
+
+    ./tes3mp-deploy.sh --help
+
+**Install** TES3MP client, server and its dependencies
+
+    ./tes3mp-deploy.sh --install
+
+Alternatively instal only the server
+
+    ./tes3mp-deploy.sh --install --server-only
+
+**Run** it
+
+Run the client browser
+
+    ./tes3mp-browser.sh
+
+Or the server
+ 
+    ./tes3mp-server.sh
+
+**Other** useful features
+
+Upgrade the TES3MP code and rebuild
+
+    ./tes3mp-deploy.sh --upgrade
+
+Auto upgrade if there are code changes upstream, particularly useful on server setups
+
+    ./tes3mp-deploy.sh --auto-upgrade --cores 1
+
+Upgrade the script itself regardless of how you downloaded it
+
+    ./tes3mp-deploy.sh --script-upgrade
+
+Build a specific TES3MP version by specifying the commit/tag and by setting a custom version string
+
+    ./tes3mp-deploy.sh --install --commit 9a519b5cc2768fbb22846767ceb03cf433726331 --version-string 0.6-alpha-20170623A
+
+--
+
+This may also work on Mac OS X provided you manually install the dependencies for building TES3MP and its major dependencies, such as RakNet
 
 # Quick instructions for using tes3mp on 64-bit Windows:
 
