@@ -81,19 +81,17 @@ This may also work on Mac OS X provided you manually install the dependencies fo
 
 **3)** Run _openmw-launcher.exe_ and select your expansions and plugins from the Data Files section.
 
-Although there are no restrictions in place as of now, you should probably disable everything other than Tribunal and BloodMoon when joining public servers so as to minimize incompatibilities.
+By default, servers require you to only use Morrowind, Tribunal and Bloodmoon.
 
 **4)** Either click the Play button from _openmw-launcher.exe_ or run _tes3mp-browser.exe_ to start the server browser.
 
-If there are no servers in the list, start your own using _tes3mp-server.exe_ and then connect to it after refreshing the browser.
+You can also start your own server using tes3mp-server.exe and then connect to it after refreshing the browser.
 
-**5)** If nothing goes wrong, you will spawn in Pelagiad and will have to input your name.
+**5)** If nothing goes wrong, the game will load up and you will have to input your name.
 
 If your name has never been used on that server, you will be asked to register it by putting in a password. If it has been used before, you will need to know its password.
 
 If it takes you more than 60 seconds to put in your password, you will be disconnected from the server.
-
-With the passwords currently being stored in plain text, try to avoid using one that you use elsewhere.
 
 Note that F2 can be used to hide the chat area. Simply press it again to reveal it.
 
