@@ -65,7 +65,7 @@ Upgrade the script itself regardless of how you downloaded it
 
 Build a specific TES3MP version by specifying the commit/tag and by setting a custom version string
 
-    ./tes3mp-deploy.sh --install --commit f61664ff6d521e10db761a550c97c6edce8f0046 --version-string 0.6.0
+    ./tes3mp-deploy.sh --install --commit tags/tes3mp-0.6.0
 
 --
 
