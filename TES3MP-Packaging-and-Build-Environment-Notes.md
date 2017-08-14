@@ -40,6 +40,9 @@ This will make it easier to deal with permissions in the future.
     deb http://security.debian.org/ jessie/updates main
     deb-src http://security.debian.org/ jessie/updates main
 
+**Do your work as user from now on**
+
+    su - user
 
 ## Toolchain
 
