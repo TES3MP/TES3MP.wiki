@@ -145,6 +145,7 @@ Jessie-backports has FFMPEG but its linked to PulseAudio, better rebuild it outs
 ## Building TES3MP and creating the package
 
 **Get the TES3MP-deploy script**
+
     sudo apt-get lsb-release
     git clone https://github.com/GrimKriegor/TES3MP-deploy.git
     cd TES3MP-deploy
