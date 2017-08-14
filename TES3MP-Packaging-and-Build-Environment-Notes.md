@@ -5,7 +5,7 @@ Debian 8 is choosen as the base system as its old enough to contain legacy libra
 However, being so old requires the compilation of a bunch of tools and dependencies for TES3MP to even build.
 
 
-### Chroot
+## Chroot
 
   **Create it**
   
@@ -20,7 +20,7 @@ However, being so old requires the compilation of a bunch of tools and dependenc
     sudo chroot "$CHROOT_LOCATION"/"$CHROOT"
 
 
-### Initial system hackery
+## Initial system hackery
 
 **Create a user, give it sudo access and make it the default**
 
@@ -41,7 +41,7 @@ This will make it easier to deal with permissions in the future.
     deb-src http://security.debian.org/ jessie/updates main
 
 
-### Toolchain
+## Toolchain
 
 TES3MP-server utilizes some bleeding edge C++ features which require at least GCC 6 to build.
 
@@ -65,7 +65,7 @@ It is highly recommended that the toolchain is built before the dependencies to 
     sudo update-alternatives --install /usr/bin/gcc gcc /usr/local/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/local/bin/g++-6
     
 
-### Dependencies
+## Dependencies
 
 **CMake**
 
@@ -139,7 +139,7 @@ Jessie-backports has FFMPEG but its linked to PulseAudio, better rebuild it outs
     sudo make install
 
 
-### Building TES3MP and creating the package
+## Building TES3MP and creating the package
 
 **Get the TES3MP-deploy script**
     sudo apt-get lsb-release
@@ -163,7 +163,7 @@ The script will grab the build, fetch libraries, clean up and pack it neatly int
     ./tes3mp-deploy.sh --make-package
     
 
-### Troubleshooting
+## Troubleshooting
 
 **TES3MP-server complains about libstdc++.so.6 on some old system**
 
