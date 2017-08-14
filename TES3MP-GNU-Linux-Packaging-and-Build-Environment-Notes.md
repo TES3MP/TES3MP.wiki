@@ -1,6 +1,6 @@
 This package building process relies heavily on the [TES3MP-deploy script](https://github.com/GrimKriegor/TES3MP-deploy.git) make package feature, the following documentation suggests a few steps on how to create a proper build environment that will ensure compatibility with a large number of distros and distro versions.
 
-Debian 8 is choosen as the base system as its old enough to contain legacy libraries sure to fit most distros.
+Debian 8 is chosen as the base system as it's old enough to contain legacy libraries sure to fit most distros.
 
 However, being so old requires the compilation of a bunch of tools and dependencies for TES3MP to even build.
 
@@ -72,7 +72,7 @@ It is highly recommended that the toolchain is built before the dependencies to 
 
 **CMake**
 
-TES3MP-server needs at least CMake 3.5, build it and intall it into /usr/local
+TES3MP-server needs at least CMake 3.5, build it and install it into /usr/local
 
     sudo apt-get build-dep cmake
     git clone https://github.com/Kitware/CMake.git
@@ -83,7 +83,7 @@ TES3MP-server needs at least CMake 3.5, build it and intall it into /usr/local
 
 **Boost**
 
-Boost has gotta be build with the same toolchain as TES3MP, so we ignore the system one and build it ourselves.
+Boost has got to be built with the same toolchain as TES3MP, so we ignore the system one and build it ourselves.
 
     sudo apt-get build-dep libboost-all-dev
     wget https://dl.bintray.com/boostorg/release/1.64.0/source/boost_1_64_0.tar.gz
@@ -107,7 +107,7 @@ Debian's MyGUI is too old and upstream is incompatible with OpenMW, downgrade to
 
 **OpenSceneGraph**
 
-Debian's OSG is also too old, we must build it from source. Besides, Scraw's OSG fork will provide a performance boost.
+Debian's OSG is also too old, we must build it from source. Besides, Scrawl's OSG fork will provide a performance boost.
 
     sudo apt-get build-dep libopenscenegraph-dev
     git clone https://github.com/scrawl/osg.git
@@ -131,7 +131,7 @@ The server browser requires at least QT 5.5.
 
 **FFMPEG**
 
-Jessie-backports has FFMPEG but its linked to PulseAudio, better rebuild it outselves for max compatibility.
+Jessie-backports has FFMPEG but it's linked to PulseAudio, better rebuild it ourselves for max compatibility.
 
     sudo build-dep ffmpeg
     sudo apt-get install yasm libmp3lame-dev libopus-dev
@@ -152,11 +152,11 @@ Jessie-backports has FFMPEG but its linked to PulseAudio, better rebuild it outs
     
 **Build TES3MP and some of its dependencies**
 
-PATH and LD_LIBRARY_PATH are set to point to out nearly built and installed dependencies.
+PATH and LD_LIBRARY_PATH are set to point to our neatly built and installed dependencies.
   
     PATH=/usr/local/bin:$PATH LD_LIBRARY_PATH=/usr/local/lib64:/usr/local/lib ./tes3mp-deploy.sh --install --commit tags/tes3mp-0.6.0
     
-**(Optional) Rebuild or upgrade TES3MP after the first install**
+**(Optional) Rebuild or upgrade TES3MP after the first installation**
 
     PATH=/usr/local/bin:$PATH LD_LIBRARY_PATH=/usr/local/lib64:/usr/local/lib ./tes3mp-deploy.sh --rebuild --commit tags/tes3mp-0.6.1
     
