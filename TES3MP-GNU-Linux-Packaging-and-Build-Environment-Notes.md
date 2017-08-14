@@ -173,7 +173,7 @@ The script will grab the build, fetch libraries, clean up and pack it neatly int
 
 Might be a good idea to get a fresh copy of **libstdc++.so.6** from a recent system and drop it into the package lib/ folder for extra compatibility with older systems
 
-    cp -r --preserve=links libstdc++.so.6* .
+    cp -r --preserve=links /usr/lib/libstdc++.so.6* .
 
 **CMake can't find OSG**
 
