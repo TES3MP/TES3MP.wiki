@@ -1,9 +1,8 @@
 # Microsoft Windows 64-bit
 
-**Release 0.6.0**
+**Release 0.6.1**
 
-https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.6.0/tes3mp.Win64.release.0.6.0.zip
-
+https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.6.1/tes3mp.Win64.release.0.6.1.zip
 
 # GNU/Linux (and maybe Mac OS X)
 **Distro agnostic install and upgrade script**
@@ -65,7 +64,7 @@ Upgrade the script itself regardless of how you downloaded it
 
 Build a specific TES3MP version by specifying the commit/tag
 
-    ./tes3mp-deploy.sh --install --commit tags/tes3mp-0.6.0
+    ./tes3mp-deploy.sh --install --commit tags/tes3mp-0.6.1
 
 --
 
