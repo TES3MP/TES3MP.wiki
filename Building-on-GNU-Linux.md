@@ -68,4 +68,6 @@ This may also work on Mac OS X provided you manually install the dependencies fo
 
 *Work in progress*
 
-You might wanna take a look at the insides of the TES3MP-deploy script to get an idea
+You might wanna take a look at the insides of the TES3MP-deploy script to get an idea.
+
+The [tarball package creation guide](https://github.com/TES3MP/openmw-tes3mp/wiki/Creating-tarball-packages-on-GNU-Linux) might also be useful handling some dependencies.
