@@ -1,20 +1,4 @@
-# Microsoft Windows 64-bit
-
-**Latest pre-built package**
-
-https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.6.1/tes3mp.Win64.release.0.6.1.zip
-
-**Build instructions**
-
-https://steamcommunity.com/groups/mwmulti/discussions/1/343788552545812491/
-
-# GNU/Linux (and maybe Mac OS X)
-
-**Latest pre-built package**
-
-https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.6.1/tes3mp-GNU.Linux-x86_64-release-0.6.1-f5e23d5fc6-p5.tar.gz
-
-# Quick instructions for using tes3mp on 64-bit Windows:
+Visit the [GitHub releases page](https://github.com/TES3MP/openmw-tes3mp/releases) and pick the latest version package that suits your operating system.
 
 **1)** Download tes3mp from above and unpack it somewhere.
 
