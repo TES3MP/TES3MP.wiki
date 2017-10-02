@@ -14,11 +14,12 @@ By default, servers require you to only use Morrowind, Tribunal and Bloodmoon.
 
 You can also start your own server using tes3mp-server.exe and then connect to it after refreshing the browser.
 
-**5)** If nothing goes wrong, the game will load up and you will have to input your name.
+**5)** In the server browser, double click on a server of your choice and check its details, then try to connect to it.
+
+If your list of plugins matches up with it, the game will load up and you will have to input your name.
 
 If your name has never been used on that server, you will be asked to register it by putting in a password. If it has been used before, you will need to know its password.
 
 If it takes you more than 60 seconds to put in your password, you will be disconnected from the server.
 
 Note that F2 can be used to hide the chat area. Simply press it again to reveal it.
-
