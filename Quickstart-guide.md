@@ -1,18 +1,16 @@
-
-
 **1)** Visit the [GitHub releases page](https://github.com/TES3MP/openmw-tes3mp/releases), pick the latest version package that suits your operating system and unpack it somewhere.
 
-**2)** Run _openmw-wizard.exe_ from the tes3mp folder and point it to your Morrowind installation.
+**2)** Run the _openmw-wizard_ executable from the tes3mp folder and point it to your Morrowind installation.
 
-(This step is not necessary if you already have OpenMW installed and working, because tes3mp will simply use the same settings as it.)
+(This step is not necessary if you already have OpenMW installed and working, because TES3MP will simply use the same settings as it.)
 
-**3)** Run _openmw-launcher.exe_ and select your expansions and plugins from the Data Files section.
+**3)** Run the _openmw-launcher_ executable and select your expansions and plugins from the Data Files section.
 
 By default, servers require you to only use Morrowind, Tribunal and Bloodmoon.
 
-**4)** Either click the Play button from _openmw-launcher.exe_ or run _tes3mp-browser.exe_ to start the server browser.
+**4)** Either click the Play button from _openmw-launcher_ or run the _tes3mp-browser_ executable to start the server browser.
 
-You can also start your own server using tes3mp-server.exe and then connect to it after refreshing the browser.
+You can also start your own server using the tes3mp-server executable and then connect to it after refreshing the browser.
 
 **5)** In the server browser, double click on a server of your choice and check its details, then try to connect to it.
 
