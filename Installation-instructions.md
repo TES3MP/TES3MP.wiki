@@ -14,8 +14,6 @@ https://steamcommunity.com/groups/mwmulti/discussions/1/343788552545812491/
 
 https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.6.1/tes3mp-GNU.Linux-x86_64-release-0.6.1-f5e23d5fc6-p5.tar.gz
 
-**Distro agnostic install and upgrade script**
-
 # Quick instructions for using tes3mp on 64-bit Windows:
 
 **1)** Download tes3mp from above and unpack it somewhere.
