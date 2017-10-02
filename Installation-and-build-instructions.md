@@ -5,6 +5,9 @@
 https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.6.1/tes3mp.Win64.release.0.6.1.zip
 
 # GNU/Linux (and maybe Mac OS X)
+**Latest pre-built package**
+[TES3MP 0.6.1 GNU/Linux package](https://github.com/TES3MP/openmw-tes3mp/releases/download/tes3mp-0.6.1/tes3mp-GNU.Linux-x86_64-release-0.6.1-f5e23d5fc6-p5.tar.gz)
+
 **Distro agnostic install and upgrade script**
 
 https://github.com/GrimKriegor/TES3MP-deploy
