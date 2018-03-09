@@ -1,4 +1,4 @@
-**1)** Visit the [GitHub releases page](https://github.com/TES3MP/openmw-tes3mp/releases), pick the latest version package that suits your operating system and unpack it somewhere.
+**1)** Visit the [GitHub releases page](https://github.com/TES3MP/openmw-tes3mp/releases), pick the latest version package that suits your operating system and unpack it in its own folder somewhere. Do not unpack it in the same folder as a previous OpenMW installation.
 
 **2)** Run the _openmw-wizard_ executable from the tes3mp folder and point it to your Morrowind installation.
 
