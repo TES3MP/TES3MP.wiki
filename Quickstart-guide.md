@@ -21,4 +21,3 @@ If your name has never been used on that server, you will be asked to register i
 If it takes you more than 60 seconds to put in your password, you will be disconnected from the server.
 
 Note that F2 can be used to hide the chat area. Simply press it again to reveal it.
-hi gianni
