@@ -15,7 +15,7 @@ cd TES3MP-server
 ./tes3mp-server
 ```
 
-### I'm not an avid Linux user:
+### I'm not an avid GNU+Linux user:
 1. Install libluajit
   * terminal: `sudo apt install libluajit-5.1.2`
 2. Download the latest released archive for arm from: https://github.com/TES3MP/openmw-tes3mp/releases
