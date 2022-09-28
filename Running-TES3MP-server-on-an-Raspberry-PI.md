@@ -8,7 +8,7 @@ To keep this guide as simple as possible we will presume you'll install it in th
 ### Quickguide: I'm no scrub
 ```bash
 #!/bin/bash
-sudo apt install libluajit-5.1.2
+sudo apt install libluajit-5.1-2
 wget https://github.com/TES3MP/openmw-tes3mp/releases/download/0.7.0-alpha/tes3mp-server-GNU+Linux-armv7l-release-0.7.0-alpha-cb5e24e6c5-ad96473bf5.tar.gz
 tar xfz tes3mp-server-GNU+Linux-armv7l-release-0.7.0-alpha-cb5e24e6c5-ad96473bf5.tar.gz
 cd TES3MP-server
@@ -17,7 +17,7 @@ cd TES3MP-server
 
 ### I'm not an avid GNU+Linux user:
 1. Install libluajit
-  * terminal: `sudo apt install libluajit-5.1.2`
+  * terminal: `sudo apt install libluajit-5.1-2`
 2. Download the latest released archive for arm from: https://github.com/TES3MP/openmw-tes3mp/releases
   * The archive looks like this: tes3mp-server-GNU+Linux-armv7l-release-*.tar.gz
 3. Move the archive to `~/` either with the terminal or an file explorer/browser
